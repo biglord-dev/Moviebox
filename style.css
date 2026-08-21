@@ -4,10 +4,28 @@
     box-sizing: border-box
 
 } 
-body{
+
+:root {
+    --bgMain:#be123c;
+    --mainFont: "DM Sans", sans-serif;
+}
+body {
+    font-family: var(--mainFont);
+    padding: 0 98px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+     align-items: center;
+     padding: 17px 0;
+}
+a {
+    text-decoration: none;
+}
+.logo, .menu .navs{
     display: flex;
     justify-content: center;
     align-items: center;
-    
+    gap: 15px;
 }
 
